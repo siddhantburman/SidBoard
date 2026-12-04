@@ -1,0 +1,6 @@
+{
+  "name": "SidBoard",
+  "description": "SidBoard is a modern online whiteboard where users can draw, brainstorm, visualize ideas, organize concepts, and create freely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

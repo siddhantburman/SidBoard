@@ -1,0 +1,31 @@
+{
+  "name": "sidboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "vite --port=3000 --host=0.0.0.0",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "test": "node --test tests/frontendUtils.test.mjs",
+    "lint": "node --check vite.config.js scripts/dev.mjs src/constants/app.js src/hooks/useHistory.js src/hooks/useViewport.js src/hooks/useCanvas.js src/hooks/useAutoSave.js src/utils/api.js src/utils/canvasUtils.js src/utils/drawingUtils.js src/utils/eraserUtils.js src/utils/shapeUtils.js src/utils/textUtils.js src/utils/selectionUtils.js src/utils/historyUtils.js src/utils/viewportUtils.js src/utils/propertyUtils.js src/utils/layerUtils.js src/utils/storageUtils.js src/utils/boardStorage.js src/utils/exportUtils.js src/utils/exportPNG.js src/utils/exportSVG.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}
